@@ -1,0 +1,334 @@
+{
+  "config_paths": [
+    {
+      "error": null,
+      "exists": true,
+      "kind": "directory",
+      "path": "C:\\Users\\developer",
+      "readable": true,
+      "resolved_path": "C:\\Users\\developer",
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "exists": true,
+      "kind": "file",
+      "path": "C:\\Users\\developer\\.gitconfig",
+      "readable": true,
+      "resolved_path": "C:\\Users\\developer\\.gitconfig",
+      "status": "ok"
+    },
+    {
+      "error": null,
+      "exists": true,
+      "kind": "directory",
+      "path": "C:\\Users\\developer\\projects\\cli-diagnostics-tool",
+      "readable": true,
+      "resolved_path": "C:\\Users\\developer\\projects\\cli-diagnostics-tool",
+      "status": "ok"
+    }
+  ],
+  "dependencies": {
+    "modules": [
+      {
+        "error": null,
+        "installed": true,
+        "name": "argparse",
+        "required": true,
+        "status": "ok",
+        "version": null
+      },
+      {
+        "error": null,
+        "installed": true,
+        "name": "json",
+        "required": true,
+        "status": "ok",
+        "version": null
+      },
+      {
+        "error": null,
+        "installed": true,
+        "name": "pathlib",
+        "required": true,
+        "status": "ok",
+        "version": null
+      },
+      {
+        "error": null,
+        "installed": true,
+        "name": "platform",
+        "required": true,
+        "status": "ok",
+        "version": null
+      },
+      {
+        "error": null,
+        "installed": true,
+        "name": "shutil",
+        "required": true,
+        "status": "ok",
+        "version": null
+      },
+      {
+        "error": null,
+        "installed": true,
+        "name": "subprocess",
+        "required": true,
+        "status": "ok",
+        "version": null
+      },
+      {
+        "error": null,
+        "installed": true,
+        "name": "pip",
+        "required": false,
+        "status": "ok",
+        "version": "25.0.1"
+      },
+      {
+        "error": null,
+        "installed": false,
+        "name": "pytest",
+        "required": false,
+        "status": "missing",
+        "version": null
+      },
+      {
+        "error": null,
+        "installed": false,
+        "name": "setuptools",
+        "required": false,
+        "status": "missing",
+        "version": null
+      },
+      {
+        "error": null,
+        "installed": true,
+        "name": "venv",
+        "required": false,
+        "status": "ok",
+        "version": null
+      }
+    ],
+    "status": "ok"
+  },
+  "disk": {
+    "error": null,
+    "free_bytes": 343597383680,
+    "free_gb": 320.0,
+    "path": "C:\\Users\\developer\\projects\\cli-diagnostics-tool",
+    "status": "ok",
+    "total_bytes": 549755813888,
+    "total_gb": 512.0,
+    "used_bytes": 206158430208,
+    "used_gb": 192.0,
+    "used_percent": 37.5
+  },
+  "environment": {
+    "issues": [
+      {
+        "category": "environment",
+        "message": "PATH contains 2 missing or inaccessible entries.",
+        "severity": "warning"
+      }
+    ],
+    "status": "warning",
+    "variables": [
+      {
+        "is_set": true,
+        "name": "COMSPEC",
+        "required": false,
+        "status": "ok",
+        "value": "C:\\Windows\\System32\\cmd.exe"
+      },
+      {
+        "is_set": false,
+        "name": "CONDA_PREFIX",
+        "required": false,
+        "status": "unset",
+        "value": null
+      },
+      {
+        "is_set": false,
+        "name": "EDITOR",
+        "required": false,
+        "status": "unset",
+        "value": null
+      },
+      {
+        "is_set": true,
+        "name": "PATH",
+        "path_summary": {
+          "duplicate_count": 0,
+          "entry_count": 24,
+          "missing_count": 2,
+          "missing_entries_sample": [
+            "C:\\Tools\\legacy-sdk\\bin",
+            "C:\\Users\\developer\\AppData\\Roaming\\npm"
+          ],
+          "valid_count": 22
+        },
+        "required": true,
+        "status": "warning",
+        "value": "24 entries (22 valid)"
+      },
+      {
+        "is_set": false,
+        "name": "PYTHONPATH",
+        "required": false,
+        "status": "unset",
+        "value": null
+      },
+      {
+        "is_set": true,
+        "name": "PYTHONUTF8",
+        "required": false,
+        "status": "ok",
+        "value": "1"
+      },
+      {
+        "is_set": true,
+        "name": "TEMP",
+        "required": false,
+        "status": "ok",
+        "value": "C:\\Users\\developer\\AppData\\Local\\Temp"
+      },
+      {
+        "is_set": true,
+        "name": "TMP",
+        "required": false,
+        "status": "ok",
+        "value": "C:\\Users\\developer\\AppData\\Local\\Temp"
+      },
+      {
+        "is_set": true,
+        "name": "USERPROFILE",
+        "required": true,
+        "status": "ok",
+        "value": "C:\\Users\\developer"
+      },
+      {
+        "is_set": false,
+        "name": "VIRTUAL_ENV",
+        "required": false,
+        "status": "unset",
+        "value": null
+      }
+    ]
+  },
+  "generated_at": "2026-12-25T16:40:00Z",
+  "os": {
+    "cpu_count": 8,
+    "hostname": "dev-workstation",
+    "machine": "AMD64",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "release": "11",
+    "system": "Windows",
+    "version": "10.0.22631"
+  },
+  "python": {
+    "architecture": "64bit",
+    "executable": "C:\\Users\\developer\\projects\\cli-diagnostics-tool\\.venv\\Scripts\\python.exe",
+    "implementation": "CPython",
+    "in_virtualenv": true,
+    "meets_requirement": true,
+    "min_required": "3.9",
+    "prefix": "C:\\Users\\developer\\projects\\cli-diagnostics-tool\\.venv",
+    "status": "ok",
+    "version": "3.12.10",
+    "version_info": {
+      "major": 3,
+      "micro": 10,
+      "minor": 12
+    }
+  },
+  "schema_version": "1.0.0",
+  "summary": {
+    "checks_passed": 20,
+    "error_count": 0,
+    "issues": [
+      {
+        "category": "environment",
+        "message": "PATH contains 2 missing or inaccessible entries.",
+        "severity": "warning"
+      }
+    ],
+    "overall_status": "warning",
+    "warning_count": 1
+  },
+  "tools": [
+    {
+      "error": null,
+      "installed": true,
+      "name": "git",
+      "path": "C:\\Program Files\\Git\\cmd\\git.exe",
+      "required": true,
+      "status": "ok",
+      "version": "git version 2.47.0.windows.1"
+    },
+    {
+      "error": null,
+      "installed": true,
+      "name": "python",
+      "path": "C:\\Users\\developer\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "required": true,
+      "status": "ok",
+      "version": "Python 3.12.10"
+    },
+    {
+      "error": null,
+      "installed": true,
+      "name": "curl",
+      "path": "C:\\Windows\\System32\\curl.exe",
+      "required": false,
+      "status": "ok",
+      "version": "curl 8.10.1 (Windows) libcurl/8.10.1 Schannel zlib/1.3.1 WinIDN"
+    },
+    {
+      "error": null,
+      "installed": false,
+      "name": "docker",
+      "path": null,
+      "required": false,
+      "status": "missing",
+      "version": null
+    },
+    {
+      "error": null,
+      "installed": true,
+      "name": "node",
+      "path": "C:\\Program Files\\nodejs\\node.exe",
+      "required": false,
+      "status": "ok",
+      "version": "v22.12.0"
+    },
+    {
+      "error": null,
+      "installed": true,
+      "name": "npm",
+      "path": "C:\\Program Files\\nodejs\\npm.cmd",
+      "required": false,
+      "status": "ok",
+      "version": "10.9.0"
+    },
+    {
+      "error": null,
+      "installed": true,
+      "name": "pip",
+      "path": "C:\\Users\\developer\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\pip.exe",
+      "required": false,
+      "status": "ok",
+      "version": "pip 25.0.1 from C:\\Users\\developer\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pip (python 3.12)"
+    },
+    {
+      "error": null,
+      "installed": true,
+      "name": "ssh",
+      "path": "C:\\Windows\\System32\\OpenSSH\\ssh.exe",
+      "required": false,
+      "status": "ok",
+      "version": "OpenSSH_for_Windows_9.5p1, LibreSSL 3.8.2"
+    }
+  ]
+}
